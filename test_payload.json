@@ -1,0 +1,17 @@
+{
+    "nombre": "Juan",
+    "edad": 10,
+    "genero": "M",
+    "respuestas": [
+        "NADA",
+        "MUCHO",
+        "POCO",
+        "BASTANTE",
+        "NADA",
+        "POCO",
+        "MUCHO",
+        "BASTANTE",
+        "NADA",
+        "POCO"
+    ]
+}
